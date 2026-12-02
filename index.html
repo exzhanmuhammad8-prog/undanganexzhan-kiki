@@ -1,0 +1,892 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f4ebdd">
+<title>The Wedding | Javanese Modern</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+:root {
+  --cream: #f4ebdd;
+  --ivory: #fffaf2;
+  --gold: #b18a52;
+  --brown: #704c3c;
+  --terracotta: #a65f4c;
+  --dark: #46352c;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--ivory);
+  color: var(--dark);
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+h1, h2, h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 38px;
+  color: var(--brown);
+}
+
+p {
+  margin: 10px 0;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.gold-line {
+  width: 65px;
+  height: 1px;
+  background: var(--gold);
+  margin: 20px auto;
+}
+
+.eyebrow {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+.section {
+  padding: 75px 22px;
+  text-align: center;
+  position: relative;
+}
+
+.section-inner {
+  max-width: 550px;
+  margin: auto;
+}
+
+.pattern {
+  background-color: var(--cream);
+  background-image:
+    radial-gradient(circle at 50% 50%,
+    transparent 35%, #b18a521c 36%, transparent 38%);
+  background-size: 35px 35px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--brown);
+  color: white;
+  border: 1px solid var(--gold);
+  padding: 12px 26px;
+  border-radius: 3px;
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 1px;
+  margin-top: 18px;
+  cursor: pointer;
+}
+
+.btn-light {
+  background: transparent;
+  color: var(--brown);
+}
+
+/* COVER */
+
+.cover {
+  height: 100svh;
+  min-height: 650px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  background:
+    linear-gradient(#21160b88,#21160b88),
+    url('images/cover.jpg') center/cover no-repeat;
+  padding: 25px;
+}
+
+.cover-content {
+  position: relative;
+  z-index: 2;
+  border: 1px solid #d5b477;
+  outline: 1px solid #d5b47777;
+  outline-offset: 8px;
+  width: 100%;
+  max-width: 400px;
+  padding: 50px 15px;
+}
+
+.cover h1 {
+  font-size: 55px;
+  color: #fff5e7;
+  margin: 22px 0;
+}
+
+.cover .eyebrow {
+  color: #e8c78e;
+}
+
+.cover-date {
+  letter-spacing: 3px;
+  margin-top: 25px;
+}
+
+.guest {
+  margin-top: 35px;
+  font-size: 11px;
+}
+
+#guestName {
+  font-weight: 600;
+  color: #f1d4a5;
+}
+
+/* INTRO */
+
+.intro {
+  background: var(--ivory);
+  padding-top: 90px;
+}
+
+.intro h2 {
+  font-size: 44px;
+  margin: 18px 0;
+}
+
+.arabic {
+  font-size: 24px;
+  color: var(--gold);
+  margin-bottom: 25px;
+}
+
+/* PROFILE */
+
+.profile-card {
+  margin: 35px auto;
+}
+
+.profile-img {
+  width: 195px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 100px 100px 4px 4px;
+  border: 4px solid var(--ivory);
+  outline: 1px solid var(--gold);
+  outline-offset: 5px;
+}
+
+.profile-card h3 {
+  font-size: 32px;
+  margin-top: 18px;
+  color: var(--brown);
+}
+
+.ampersand {
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--gold);
+  font-size: 50px;
+}
+
+/* COUNTDOWN */
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 30px 0;
+}
+
+.time-box {
+  width: 70px;
+  background: var(--brown);
+  color: white;
+  padding: 15px 5px;
+  border-bottom: 3px solid var(--gold);
+}
+
+.time-box strong {
+  font-size: 24px;
+  display: block;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.time-box span {
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+/* EVENT */
+
+.event-card {
+  background: var(--ivory);
+  border: 1px solid #d9c7a9;
+  padding: 30px 18px;
+  margin: 25px auto;
+  max-width: 390px;
+  box-shadow: 0 8px 25px #704c3c10;
+}
+
+.event-card h3 {
+  font-size: 32px;
+  color: var(--brown);
+}
+
+.event-icon {
+  font-size: 28px;
+  color: var(--gold);
+}
+
+/* STORY */
+
+.story {
+  border-left: 1px solid var(--gold);
+  margin: 35px 15px;
+  padding-left: 25px;
+  text-align: left;
+}
+
+.story-item {
+  margin-bottom: 35px;
+  position: relative;
+}
+
+.story-item::before {
+  content: '';
+  width: 10px;
+  height: 10px;
+  background: var(--gold);
+  border-radius: 50%;
+  position: absolute;
+  left: -31px;
+  top: 8px;
+}
+
+.story-item h3 {
+  font-size: 26px;
+}
+
+/* GALLERY */
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.gallery img:first-child {
+  grid-column: span 2;
+  height: 260px;
+}
+
+/* RSVP */
+
+input, select, textarea {
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0;
+  border: 1px solid #d6c5ae;
+  background: #fffdf9;
+  font-family: inherit;
+  color: var(--dark);
+  border-radius: 3px;
+}
+
+form {
+  max-width: 420px;
+  margin: 25px auto 0;
+  text-align: left;
+}
+
+textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+/* GIFT */
+
+.gift-card {
+  border: 1px solid var(--gold);
+  background: white;
+  padding: 25px;
+  margin: 20px auto;
+  max-width: 370px;
+}
+
+.account {
+  font-size: 23px;
+  letter-spacing: 2px;
+  color: var(--brown);
+  margin: 15px 0;
+}
+
+/* MUSIC */
+
+.music-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 18px;
+  z-index: 99;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: var(--brown);
+  color: white;
+  border: 1px solid var(--gold);
+  font-size: 19px;
+  cursor: pointer;
+  box-shadow: 0 3px 12px #0003;
+}
+
+/* FOOTER */
+
+.footer {
+  background: var(--brown);
+  color: #fff5e7;
+  padding: 65px 20px;
+  text-align: center;
+}
+
+.footer h2 {
+  color: #e8c78e;
+  font-size: 45px;
+}
+
+.footer .eyebrow {
+  color: #e8c78e;
+}
+
+.hidden {
+  display: none;
+}
+
+@media(min-width:700px) {
+  .section {
+    padding: 95px 25px;
+  }
+
+  .cover h1 {
+    font-size: 70px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- COVER -->
+<header class="cover" id="cover">
+  <div class="cover-content">
+    <p class="eyebrow">The Wedding Celebration</p>
+
+    <h1>Exzhan & Kiki</h1>
+
+    <div class="gold-line"></div>
+
+    <p>Dengan penuh rasa syukur</p>
+    <p class="cover-date">MINGGU, 24 JANUARI 2027</p>
+
+    <div class="guest">
+      Kepada Yth.<br>
+      <span id="guestName">Bapak/Ibu/Saudara/i</span>
+    </div>
+
+    <button class="btn" onclick="openInvitation()">
+      BUKA UNDANGAN
+    </button>
+  </div>
+</header>
+
+<!-- MUSIK -->
+<audio id="music" loop>
+  <source src="music/lagu.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-btn hidden" id="musicBtn"
+onclick="toggleMusic()">♫</button>
+
+<main id="mainContent" class="hidden">
+
+<!-- PEMBUKA -->
+<section class="section intro">
+  <div class="section-inner">
+    <p class="arabic">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</p>
+
+    <p class="eyebrow">Assalamu'alaikum Wr. Wb.</p>
+
+    <h2>We Are Getting Married</h2>
+
+    <div class="gold-line"></div>
+
+    <p>
+      Dengan memohon rahmat dan ridho Allah SWT,
+      kami bermaksud menyelenggarakan pernikahan
+      dan mengundang Bapak/Ibu/Saudara/i untuk
+      memberikan doa restu.
+    </p>
+  </div>
+</section>
+
+<!-- PENGANTIN -->
+<section class="section pattern">
+  <div class="section-inner">
+    <p class="eyebrow">The Bride & Groom</p>
+    <h2>Mempelai</h2>
+
+    <div class="profile-card">
+      <img class="profile-img"
+      src="images/pria.jpg" alt="Mempelai pria">
+
+      <h3>Exzhan Muhammad </h3>
+      <p>Putra dari</p>
+      <p>Bapak Supodo Teguh & Ibu Kusmiyati</p>
+    </div>
+
+    <div class="ampersand">&</div>
+
+    <div class="profile-card">
+      <img class="profile-img"
+      src="images/wanita.jpg" alt="Mempelai wanita">
+
+      <h3>Rizky Ikhtiar Rini</h3>
+      <p>Putri dari</p>
+      <p>Bapak Kasmo & Ibu Marsi</p>
+    </div>
+  </div>
+</section>
+
+<!-- COUNTDOWN -->
+<section class="section">
+  <div class="section-inner">
+    <p class="eyebrow">Save The Date</p>
+    <h2>Menuju Hari Bahagia</h2>
+
+    <p>24 Januari 2027</p>
+
+    <div class="countdown">
+      <div class="time-box">
+        <strong id="days">0</strong>
+        <span>HARI</span>
+      </div>
+
+      <div class="time-box">
+        <strong id="hours">0</strong>
+        <span>JAM</span>
+      </div>
+
+      <div class="time-box">
+        <strong id="minutes">0</strong>
+        <span>MENIT</span>
+      </div>
+
+      <div class="time-box">
+        <strong id="seconds">0</strong>
+        <span>DETIK</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACARA -->
+<section class="section pattern">
+  <div class="section-inner">
+    <p class="eyebrow">Wedding Event</p>
+    <h2>Rangkaian Acara</h2>
+
+    <div class="event-card">
+      <div class="event-icon">✧</div>
+      <h3>Akad Nikah</h3>
+      <div class="gold-line"></div>
+
+      <p>Minggu, 24 Januari 2027</p>
+      <p>Pukul 09.00 WIB - Selesai</p>
+
+      <p>Graha Sasoso Mulyo</p>
+      <p>Wonogiri, Jawa Tengah</p>
+
+      <a class="btn"
+      href="https://maps.app.goo.gl/TR8XShjE4vksY17aA?g_st=ac"/"
+      target="_blank">
+        LOKASI ACARA
+      </a>
+    </div>
+
+    <div class="event-card">
+      <div class="event-icon">✧</div>
+      <h3>Resepsi</h3>
+      <div class="gold-line"></div>
+
+      <p>Minggu, 24 Januari 2027</p>
+      <p>Pukul 10.00 - 12.00 WIB</p>
+
+      <p>Graha Sasono Mulyo</p>
+      <p>Wonogiri, Jawa Tengah</p>
+
+      <a class="btn"
+      href="https://maps.app.goo.gl/TR8XShjE4vksY17aA?g_st=ac/"
+      target="_blank">
+        LOKASI ACARA
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- LOVE STORY -->
+<section class="section">
+  <div class="section-inner">
+    <p class="eyebrow">Our Journey</p>
+    <h2>Kisah Kami</h2>
+
+    <div class="story">
+      <div class="story-item">
+        <p class="eyebrow">2022</p>
+        <h3>Awal Pertemuan</h3>
+        <p>
+          Berawal dari sebuah pertemuan sederhana,
+          kami mulai mengenal satu sama lain.
+        </p>
+      </div>
+
+      <div class="story-item">
+        <p class="eyebrow">2024</p>
+        <h3>Menjalin Komitmen</h3>
+        <p>
+          Seiring waktu, kami belajar saling
+          memahami dan memantapkan hati.
+        </p>
+      </div>
+
+      <div class="story-item">
+        <p class="eyebrow">2026</p>
+        <h3>Hari Bahagia</h3>
+        <p>
+          Kini kami memutuskan untuk melangkah
+          bersama dalam ikatan pernikahan.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERI -->
+<section class="section pattern">
+  <div class="section-inner">
+    <p class="eyebrow">Our Memories</p>
+    <h2>Galeri Foto</h2>
+
+    <div class="gallery">
+      <img src="images/galeri1.jpg" alt="Foto 1">
+      <img src="images/galeri2.jpg" alt="Foto 2">
+      <img src="images/galeri3.jpg" alt="Foto 3">
+    </div>
+  </div>
+</section>
+
+<!-- RSVP -->
+<section class="section">
+  <div class="section-inner">
+    <p class="eyebrow">Confirmation</p>
+    <h2>RSVP</h2>
+    <p>Mohon konfirmasi kehadiran Anda.</p>
+
+    <form onsubmit="sendRSVP(event)">
+      <input id="name" type="text"
+      placeholder="Nama lengkap" required>
+
+      <select id="attendance" required>
+        <option value="">Konfirmasi kehadiran</option>
+        <option value="Hadir">Hadir</option>
+        <option value="Tidak Hadir">Tidak Hadir</option>
+        <option value="Masih Ragu">Masih Ragu</option>
+      </select>
+
+      <select id="people">
+        <option value="1">1 Orang</option>
+        <option value="2">2 Orang</option>
+        <option value="3">3 Orang</option>
+      </select>
+
+      <button class="btn" type="submit">
+        KIRIM RSVP
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- UCAPAN -->
+<section class="section pattern">
+  <div class="section-inner">
+    <p class="eyebrow">Best Wishes</p>
+    <h2>Ucapan & Doa</h2>
+
+    <form onsubmit="sendWish(event)">
+      <input id="wishName"
+      placeholder="Nama Anda" required>
+
+      <textarea id="wishMessage"
+      placeholder="Tuliskan ucapan dan doa..."
+      required></textarea>
+
+      <button class="btn" type="submit">
+        KIRIM UCAPAN
+      </button>
+    </form>
+    <p style="font-size:10px">
+      Ucapan akan dikirim melalui WhatsApp.
+    </p>
+  </div>
+</section>
+
+<!-- GIFT -->
+<section class="section">
+  <div class="section-inner">
+    <p class="eyebrow">Wedding Gift</p>
+    <h2>Tanda Kasih</h2>
+
+    <p>
+      Doa restu Anda merupakan hadiah terindah
+      bagi perjalanan baru kami.
+    </p>
+
+    <div class="gift-card">
+      <h3>Bank BNI</h3>
+      <div class="gold-line"></div>
+
+      <p class="account" id="account">
+        0839778498
+      </p>
+
+      <p>Atas Nama: EXZHAN MUHAMMAD</p>
+
+      <button class="btn"
+      onclick="copyAccount()">
+        SALIN NOMOR REKENING
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- PENUTUP -->
+<footer class="footer">
+  <p class="eyebrow">Thank You</p>
+
+  <h2>Exzhan & Kiki</h2>
+
+  <div class="gold-line"></div>
+
+  <p>
+    Merupakan kebahagiaan dan kehormatan
+    bagi kami apabila Bapak/Ibu/Saudara/i
+    berkenan hadir dan memberikan doa restu.
+  </p>
+
+  <p style="margin-top:30px">
+    Wassalamu'alaikum Wr. Wb.
+  </p>
+
+  <p style="margin-top:35px;font-size:10px">
+    © 2026 Javanese Modern Wedding
+  </p>
+</footer>
+
+</main>
+
+<script>
+
+// ========================
+// BUKA UNDANGAN
+// ========================
+
+function openInvitation() {
+  document.getElementById("cover").style.display = "none";
+
+  document.getElementById("mainContent")
+  .classList.remove("hidden");
+
+  document.getElementById("musicBtn")
+  .classList.remove("hidden");
+
+  const music = document.getElementById("music");
+
+  music.play().then(() => {
+    document.getElementById("musicBtn").innerText = "♫";
+  }).catch(() => {
+    document.getElementById("musicBtn").innerText = "▶";
+  });
+
+  window.scrollTo(0,0);
+}
+
+// ========================
+// MUSIK PLAY / PAUSE
+// ========================
+
+function toggleMusic() {
+  const music = document.getElementById("music");
+  const button = document.getElementById("musicBtn");
+
+  if (music.paused) {
+    music.play().then(() => {
+      button.innerText = "♫";
+    }).catch(() => {
+      alert("Musik belum bisa diputar. Periksa file MP3.");
+    });
+  } else {
+    music.pause();
+    button.innerText = "▶";
+  }
+}
+
+// ========================
+// COUNTDOWN
+// ========================
+
+const weddingDate =
+new Date("2027-01-24T09:00:00+07:00").getTime();
+
+function updateCountdown() {
+  const now = new Date().getTime();
+  const distance = weddingDate - now;
+
+  if (distance <= 0) {
+    document.getElementById("days").innerText = "0";
+    document.getElementById("hours").innerText = "0";
+    document.getElementById("minutes").innerText = "0";
+    document.getElementById("seconds").innerText = "0";
+    return;
+  }
+
+  document.getElementById("days").innerText =
+    Math.floor(distance / 86400000);
+
+  document.getElementById("hours").innerText =
+    Math.floor((distance % 86400000) / 3600000);
+
+  document.getElementById("minutes").innerText =
+    Math.floor((distance % 3600000) / 60000);
+
+  document.getElementById("seconds").innerText =
+    Math.floor((distance % 60000) / 1000);
+}
+
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+// ========================
+// RSVP WHATSAPP
+// ========================
+
+function sendRSVP(event) {
+  event.preventDefault();
+
+  const name =
+  document.getElementById("name").value;
+
+  const status =
+  document.getElementById("attendance").value;
+
+  const people =
+  document.getElementById("people").value;
+
+  const phone = "6285972576849";
+
+  const message =
+  `Assalamu'alaikum, saya ${name}. ` +
+  `Konfirmasi kehadiran: ${status}. ` +
+  `Jumlah tamu: ${people} orang.`;
+
+  window.open(
+    "https://wa.me/" + phone +
+    "?text=" + encodeURIComponent(message),
+    "_blank"
+  );
+}
+
+// ========================
+// UCAPAN WHATSAPP
+// ========================
+
+function sendWish(event) {
+  event.preventDefault();
+
+  const name =
+  document.getElementById("wishName").value;
+
+  const message =
+  document.getElementById("wishMessage").value;
+
+  const phone = "6285972576849";
+
+  const text =
+  `Ucapan dari ${name}: ${message}`;
+
+  window.open(
+    "https://wa.me/" + phone +
+    "?text=" + encodeURIComponent(text),
+    "_blank"
+  );
+}
+
+// ========================
+// SALIN REKENING
+// ========================
+
+function copyAccount() {
+  const account =
+  document.getElementById("account").innerText;
+
+  if (navigator.clipboard) {
+    navigator.clipboard.writeText(account)
+    .then(() => alert("Nomor rekening berhasil disalin!"))
+    .catch(() => alert("Silakan salin nomor rekening secara manual."));
+  } else {
+    alert("Nomor rekening: " + account);
+  }
+}
+
+// ========================
+// NAMA TAMU DARI LINK
+// ========================
+
+const params = new URLSearchParams(
+  window.location.search
+);
+
+const guest = params.get("to");
+
+if (guest) {
+  document.getElementById("guestName").innerText =
+  decodeURIComponent(guest.replace(/\+/g," "));
+}
+
+</script>
+
+</body>
+</html>
